@@ -40,12 +40,14 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   [Detail pagina](https://www.peets.com/products/small-batch-series-subscription?_pos=1&_psq=small+batc&_psid=094f1582a&_ss=e&variant=34360225136684)
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Peet's coffee (homepage)
+ 
+  <img width="780" height="14658" alt="Peet&#39;s Coffee  The Original Craft Coffee Since 1966" src="https://github.com/user-attachments/assets/cbef0d73-0e9c-497a-9cc6-d0a2674fc172" />
+
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Small batch (detail pagina) 
+  <img width="780" height="17630" alt="Small Batch Series – Peet&#39;s Coffee" src="https://github.com/user-attachments/assets/fd4f6118-3bd9-4c1e-9044-a411b4e5955f" />
  
 </details>
 
@@ -57,7 +59,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na test in 2<sup>e</sup> werkgroep</summary>
 
   ### Bevindingen
-  Lijst met je bevindingen die in de test naar voren kwamen:
+  Lijst met je bevindingen die in de test naar voren kwamen: De website ziet er goed uit, maar ik heb nog wat mogelijkheden voor verbetering gevonden, met name: 
+
+- Er is geen dark mode
+- Er zijn images zonder alt text
+- Er kwamen nog best wat errors uit de validator
 
 </details>
 
@@ -69,7 +75,12 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
   ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  Homepagina:
+  <img width="558" height="4091" alt="Breakdown schets homepagina" src="https://github.com/user-attachments/assets/bcf7b143-887a-43da-af5f-169330ea7b7f" />
+
+  Detail pagina:
+  <img width="676" height="4096" alt="breakdown detailagina" src="https://github.com/user-attachments/assets/f155116f-21ac-42ac-9cca-4b2e96038f75" />
+
 
   ### dynamisch deel (bijv menu): 
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
